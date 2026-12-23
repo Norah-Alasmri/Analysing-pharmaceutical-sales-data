@@ -27,4 +27,4 @@ This project transforms raw, wide-format daily sales records into a structured a
 - **Google Colab** (Interactive development environment)
 
 ## How to View
-Open `Untitled1.ipynb` directly in this repository to explore the full code, outputs, and visualizations.
+Open `pharmaceutical_sales_analysis.ipynb.` directly in this repository to explore the full code, outputs, and visualizations.
