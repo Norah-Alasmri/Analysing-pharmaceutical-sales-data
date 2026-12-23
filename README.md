@@ -19,6 +19,7 @@ This project transforms raw, wide-format daily sales records into a structured a
 - **Top Categories:** Identified the leading ATC therapeutic groups (`N`, `M`, `R`) by total sales volume and average daily demand.
 - **Peak Drug Performance:** Highlighted the highest-selling category in 2017.
 - **Seasonality (`R03`):** Observed clear seasonal fluctuations in `R03` (respiratory system drugs), with noticeable demand spikes during the colder months (October–February) and a sharp drop during summer (July–August).
+- ![R03 Monthly Seasonality](r03_seasonality.png)
 
 ## Tools & Technologies
 - **Python**
